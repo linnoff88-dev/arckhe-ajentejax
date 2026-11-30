@@ -6,13 +6,13 @@
 
 > Curso prático em PT-BR para você construir do zero seu próprio agente de IA pessoal — em TypeScript, rodando 24/7 no Telegram, com memória, ferramentas e autonomia. Sem framework fechado, sem lock-in, com cada linha sendo sua.
 
-**[Acessar o curso →](https://inematds.github.io/agentejax/)**
+**[Acessar o curso →](https://linnoff88-dev.github.io/arckhe-ajentejax/)**
 
 ---
 
 ## O que é
 
-Um curso interativo no formato INEMA.CLUB, dividido em **3 trilhas / 9 módulos / 54 tópicos**, com:
+Um curso interativo no formato ARCKHé AI, dividido em **3 trilhas / 9 módulos / 54 tópicos**, com:
 
 - 🌱 **Trilha 1 · Fundamentos** — do zero até o agente respondendo no Telegram com memória e ferramentas.
 - ⚡ **Trilha 2 · Vida do Agente** — comunicação 24/7, streaming, voz, autonomia, reflexão e skills auto-geradas.
@@ -100,7 +100,7 @@ npx serve .
 1. Settings → Pages
 2. Source: `Deploy from a branch`
 3. Branch: `main` / pasta: `/ (root)`
-4. Salvar — em ~1 min o site fica em `https://inematds.github.io/agentejax/`
+4. Salvar — em ~1 min o site fica em `https://linnoff88-dev.github.io/arckhe-ajentejax/`
 
 ---
 
@@ -119,10 +119,10 @@ npx serve .
 
 MIT — faça o que quiser. Bifurca, copia, vende, adapta.
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHé AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/84-agentejax-construa-seu-agente-de-ia-pessoal/)
-- [Guia: como aprender inteligência artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-ajentejax/cursos/84-agentejax-construa-seu-agente-de-ia-pessoal/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-ajentejax/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-ajentejax/cursos/)
+<!-- /arckhe-backlink:v1 -->
