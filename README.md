@@ -1,3 +1,5 @@
+[![arckhe-ajentejax — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ajentejax/)
+
 <p align="center">
   <img src="assets/agentejax-hero.webp" alt="AgenteJAX" width="100%">
 </p>
@@ -12,7 +14,7 @@
 
 ## O que é
 
-Um curso interativo no formato ARCKHé AI, dividido em **3 trilhas / 9 módulos / 54 tópicos**, com:
+Um curso interativo no formato ARCKHÉ AI, dividido em **3 trilhas / 9 módulos / 54 tópicos**, com:
 
 - 🌱 **Trilha 1 · Fundamentos** — do zero até o agente respondendo no Telegram com memória e ferramentas.
 - ⚡ **Trilha 2 · Vida do Agente** — comunicação 24/7, streaming, voz, autonomia, reflexão e skills auto-geradas.
@@ -120,7 +122,7 @@ npx serve .
 MIT — faça o que quiser. Bifurca, copia, vende, adapta.
 
 <!-- arckhe-backlink:v1 -->
-## Mais no ARCKHé AI
+## Mais no ARCKHÉ AI
 
 - [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-ajentejax/cursos/84-agentejax-construa-seu-agente-de-ia-pessoal/)
 - [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-ajentejax/aprender-inteligencia-artificial/)
