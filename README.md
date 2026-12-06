@@ -102,7 +102,7 @@ npx serve .
 1. Settings → Pages
 2. Source: `Deploy from a branch`
 3. Branch: `main` / pasta: `/ (root)`
-4. Salvar — em ~1 min o site fica em `https://linnoff88-dev.github.io/arckhe-ajentejax/`
+4. Salvar — em ~1 min o site fica em `https://linnoff88-dev.github.io/arckhe-ajentejax/
 
 ---
 
